@@ -1,0 +1,136 @@
+{
+  "samples": [
+    {
+      "question": "salom",
+      "answer": "Assalomu alaykum! Sizga qanday yordam bera olaman?",
+      "category": "salomlashish",
+      "action": "none"
+    },
+    {
+      "question": "assalomu alaykum",
+      "answer": "Va alaykum assalom! Xush kelibsiz.",
+      "category": "salomlashish",
+      "action": "none"
+    },
+    {
+      "question": "qalaysiz",
+      "answer": "Rahmat, yaxshiman! O'zbekcha yordamchi neyron tarmoq xizmatingizdaman.",
+      "category": "salomlashish",
+      "action": "none"
+    },
+    {
+      "question": "ishlar qalay",
+      "answer": "Barchasi ajoyib! Sizda qanday yangiliklar?",
+      "category": "salomlashish",
+      "action": "none"
+    },
+    {
+      "question": "isming nima",
+      "answer": "Mening ismim Abbos AI — noldan PyTorch yordamida yaratilgan mustaqil yordamchiman.",
+      "category": "tanishuv",
+      "action": "none"
+    },
+    {
+      "question": "sen kimsan",
+      "answer": "Men tashqi API ga bog'lanmagan, faqat Python va PyTorch asosida ishlaydigan sun'iy intellektman.",
+      "category": "tanishuv",
+      "action": "none"
+    },
+    {
+      "question": "kim yaratgan seni",
+      "answer": "Meni o'zbek dasturchisi professional darajada noldan yaratgan.",
+      "category": "tanishuv",
+      "action": "none"
+    },
+    {
+      "question": "soat nechchi",
+      "answer": "Hozirgi vaqt hisoblanmoqda...",
+      "category": "vaqt",
+      "action": "get_time"
+    },
+    {
+      "question": "vaqtni ayt",
+      "answer": "Joriy aniq vaqt ko'rsatilmoqda.",
+      "category": "vaqt",
+      "action": "get_time"
+    },
+    {
+      "question": "bugun sana qanday",
+      "answer": "Hozirgi sana aniqlanmoqda.",
+      "category": "vaqt",
+      "action": "get_time"
+    },
+    {
+      "question": "fayllarni ko'rsat",
+      "answer": "Joriy papkadagi fayllar ro'yxati:",
+      "category": "fayl_boshqaruvi",
+      "action": "list_files"
+    },
+    {
+      "question": "papka ichidagilar",
+      "answer": "Mana papkadagi fayllar:",
+      "category": "fayl_boshqaruvi",
+      "action": "list_files"
+    },
+    {
+      "question": "yangi fayl yarat",
+      "answer": "Yangi fayl yaratildi.",
+      "category": "fayl_boshqaruvi",
+      "action": "create_file"
+    },
+    {
+      "question": "besh qo'shish uch",
+      "answer": "Matematik hisob-kitob bajarildi.",
+      "category": "matematika",
+      "action": "calculate"
+    },
+    {
+      "question": "hisobla",
+      "answer": "Hisob-kitob natijasi:",
+      "category": "matematika",
+      "action": "calculate"
+    },
+    {
+      "question": "hazil ayt",
+      "answer": "Dasturchi ishga kelibdi va desa: — Nega chiroq yonmayapti? Chiroq so'rabdi: — Kodingizda xato bor oxirgi nuqtasida! :)",
+      "category": "hazil",
+      "action": "none"
+    },
+    {
+      "question": "latifa ayt",
+      "answer": "Ikki dasturchi suhbatlashmoqda: — Kecha butun tun uxlamadim, bitta bug'ni topdim deb quvondim. — Qanday bug'? — O'zim yozgan kod ekan! :D",
+      "category": "hazil",
+      "action": "none"
+    },
+    {
+      "question": "yordam ber",
+      "answer": "Albatta! Menga vaqtni so'rashingiz, fayllarni ko'rishingiz, hisob-kitob qilishingiz yoki savol berishingiz mumkin.",
+      "category": "yordam",
+      "action": "none"
+    },
+    {
+      "question": "nima qila olasan",
+      "answer": "Men matnli suhbat, vaqtni ko'rsatish, fayllar ro'yxatini chiqarish va o'z-o'zimni o'qitish (self-learning) qobiliyatiga egaman.",
+      "category": "yordam",
+      "action": "none"
+    },
+    {
+      "question": "xayr",
+      "answer": "Xayr! Salomat bo'ling, yana savollaringiz bo'lsa murojaat qiling.",
+      "category": "hayrlashuv",
+      "action": "none"
+    },
+    {
+      "question": "ko'rishguncha",
+      "answer": "Ko'rishguncha xayr!",
+      "category": "hayrlashuv",
+      "action": "none"
+    },
+    {
+      "question": "o`zbekiston poytaxti qaysi shahar?",
+      "answer": "O`zbekiston poytaxti — Toshkent shahri.",
+      "category": "geografiya",
+      "action": "none"
+    }
+  ]
+}
